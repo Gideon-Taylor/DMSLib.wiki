@@ -1,5 +1,3 @@
-# Encoding Scheme
-
 Various portions of the DAT file use a unique encoding mechanism. This page aims to describe this encoding scheme.
 
 The encoder takes a stream of bytes and classifies the bytes into 2 categories, either the byte is a printable ASCII character, or the byte is non-ascii.
