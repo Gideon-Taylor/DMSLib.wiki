@@ -1,5 +1,3 @@
-# DMSLib wiki
-
 Welcome to the DMSLib Wiki, here you will find pages that describe the capabilities of this library, some usage examples, as well as documentation on the format of DataMover DAT files.
 
 ## Capabilities
