@@ -56,6 +56,7 @@ The DefaultDDLs Section is a series of binary structures
 
 ## Statement Types
 The statement type field can have one of the following values
+
 | Value | Description |
 | ---- | ----------- |
 | 1 | Table |
@@ -66,6 +67,7 @@ The statement type field can have one of the following values
 
 ## Platform IDs
 The platform ID field can have one of the following values
+
 | Value | Description |
 | ---- | ----------- |
 | 0 | SQLBase |
