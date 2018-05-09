@@ -15,7 +15,7 @@ The DataMover DAT file format consists of 5 broad sections
 
 1. File Header
 2. TableSpace List
-3. Default DDLs*
+3. [Default DDLs](DefaultDDLs)*
 4. Export Blocks
 5. File Footer
 
