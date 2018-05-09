@@ -1,5 +1,3 @@
-# DAT File Format
-
 DAT files are ASCII encoded files that contain the exported contents of PeopleSoft database tables. 
 
 ## Encoding
