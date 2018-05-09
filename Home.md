@@ -9,4 +9,4 @@ TBD
 TBD 
 
 ## File Format
-If you are interested in the file format, you should probably start at the [DMSFile](./format/DMSLib) page and explore from there.
+If you are interested in the file format, you should probably start at the [DMSFile](./DMSLib) page and explore from there.
