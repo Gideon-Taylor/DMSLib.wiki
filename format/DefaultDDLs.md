@@ -1,5 +1,19 @@
 ## Overview 
-The DefaultDDLs Section is a series of binary structures
+The DefaultDDLs Section is a big binary section that is encoded using the [encoding scheme](EncodingScheme). 
+
+The encoded information is wrapped by lines with just a `/` on them, for example:
+<pre>
+/
+B(BCAAAAAAAAAAAAAAAAAAAAAAABAAAAAAABAAABAAKEAAAAAA)A(C)B(AA)A(R)B(AA)A(E)
+A()B(AA)A(A)B(AA)A(T)B(AA)A(E)B(AA)A( )B(AA)A(T)B(AA)A(A)B(AA)A(B)B(AA)
+B()A(L)B(AA)A(E)B(AA)A( )B(AA)A(*)B(AA)A(*)B(AA)A(O)B(AA)A(W)B(AA)A(N)
+A()B(AA)A(E)B(AA)A(R)B(AA)A(*)B(AA)A(*)B(AA)A(.)B(AAFLAA)A(T)B(AA)A(B)
+A()B(AA)A(N)B(AA)A(A)B(AA)A(M)B(AA)A(E)B(AAFNAA)A( )B(AA)A(\()B(AAFLAA)
+...
+/
+</pre>
+
+Once decoded the bytes represent a series of structures.
 
 | Size | Description |
 | ---- | ----------- |
