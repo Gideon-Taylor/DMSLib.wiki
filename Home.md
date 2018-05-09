@@ -1,5 +1,12 @@
-Welcome to the DMSLib wiki!
+# DMSLib wiki
 
-Here you will find documentation on the format of DataMover DAT files.
+Welcome to the DMSLib Wiki, here you will find pages that describe the capabilities of this library, some usage examples, as well as documentation on the format of DataMover DAT files.
 
-You should probably start at the [DMSFile](#) page and explore from there.
+## Capabilities
+TBD
+
+## Usage Examples
+TBD 
+
+## File Format
+If you are interested in the file format, you should probably start at the [DMSFile](./format/DMSLib) page and explore from there.
