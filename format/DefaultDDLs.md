@@ -1,5 +1,6 @@
 ## Overview 
 The DefaultDDLs Section is a series of binary structures
+
 | Size | Description |
 | ---- | ----------- |
 | 0x04 | DDL Model Count |
