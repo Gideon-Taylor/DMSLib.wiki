@@ -1,4 +1,4 @@
-DAT files are ASCII encoded files that contain the exported contents of PeopleSoft database tables. 
+DAT files are ASCII encoded files that contain the exported contents of PeopleSoft records.
 
 ## Encoding
 The files use a unique [encoding scheme](EncodingScheme) in certain sections of the file. 
