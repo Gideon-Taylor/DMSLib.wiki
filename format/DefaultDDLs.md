@@ -4,12 +4,12 @@ The DefaultDDLs Section is a series of binary structures
 | Size | Description |
 | ---- | ----------- |
 | 0x04 | DDL Model Count |
-| ??   | [DDLModel](#DDLModel) structure (repeated for count) |
+| ??   | [DDLModel](#ddlmodel) structure (repeated for count) |
 | 0x04 | Unknown Value|
 | 0x04 | DDL Parameter Count|
-| ??   | [DDLParameter](#DDLParameter) structure (repeated for count) |
+| ??   | [DDLParameter](#ddlparameter) structure (repeated for count) |
 | 0x04 | Tablespace DDL Parameter Override Count|
-| ??   | [TablespaceParamOverride](#TablespaceParamOverride) structure (repeated for count)|
+| ??   | [TablespaceParamOverride](#tablespaceparamoverride) structure (repeated for count)|
 
 **note**: All DDLModel structures are written first, then all parameters are written, in the order that the DDLModel structures were.
 
@@ -20,8 +20,8 @@ The DefaultDDLs Section is a series of binary structures
 | 0x04 | Unknown Value |
 | 0x04 | Unknown Value |
 | 0x04 | Parameter Count |
-| 0x02 | [Statement Type](#Statement-Types) |
-| 0x02 | [Platform ID](#Platform-IDs) |
+| 0x02 | [Statement Type](#statement-types) |
+| 0x02 | [Platform ID](#platform-ids) |
 | 0x04 | DDL Statement Length |
 | ??   | Unicode DDL Statement |
 
@@ -30,8 +30,8 @@ The DefaultDDLs Section is a series of binary structures
 | Size | Description |
 | ---- | ----------- |
 | 0x04 | Unknown Value |
-| 0x02 | [Statement Type](#Statement-Types) |
-| 0x02 | [Platform ID](#Platform-IDs) |
+| 0x02 | [Statement Type](#statement-types) |
+| 0x02 | [Platform ID](#platform-ids) |
 | 0x04 | Parameter Name Length |
 | ??   | Unicode Parameter Name |
 | 0x04 | Parameter Value Length |
@@ -43,7 +43,7 @@ The DefaultDDLs Section is a series of binary structures
 | Size | Description |
 | ---- | ----------- |
 | 0x04 | Sizing Set |
-| 0x02 | [Platform ID](#Platform-IDs) |
+| 0x02 | [Platform ID](#platform-ids) |
 | 0x04 | Parameter Name Length |
 | ??   | Unicode Parameter Name |
 | 0x04 | Parameter Value Length |
