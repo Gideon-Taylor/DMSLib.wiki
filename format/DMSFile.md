@@ -59,7 +59,7 @@ PTPRC,PSPTDMOT,
 </pre>
 
 ## Default DDLs
-Bundled along side the exported data, is a copy of every DDL defined in the system. This information is stored in a binary block that is encoded. The format of this section is quite advanced and has been fully documented [here](DefaultDDL)
+Bundled along side the exported data, is a copy of every DDL defined in the system. This information is stored in a binary block that is encoded. The format of this section is quite advanced and has been fully documented [here](DefaultDDLs)
 
 ## Export Blocks
 After the Default DDLs section comes the actual exported data. This occurs as zero to many [Export Blocks](ExportBlock). An export block is a mixture between ASCII markers and comma separated encoded blocks.
